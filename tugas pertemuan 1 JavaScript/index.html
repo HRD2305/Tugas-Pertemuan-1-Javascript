@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1 - Javascript</title>
+</head>
+<body>
+
+    <h1>Hasil Perhitungan Luas</h1>
+    <div id="output"></div>
+
+    <script>
+        let panjangPP = 10;
+        let lebarPP = 5;
+        let luasPersegiPanjang = panjangPP * lebarPP;
+
+        let sisiBS = 6;
+        let luasBujurSangkar = sisiBS * sisiBS;
+
+        let alasSgt = 8;
+        let tinggiSgt = 12;
+        let luasSegitiga = 0.5 * alasSgt * tinggiSgt;
+
+        const outputDiv = document.getElementById('output');
+        outputDiv.innerHTML = `
+            <p><strong>Persegi Panjang:</strong> Panjang ${panjangPP}, Lebar ${lebarPP} = <b>${luasPersegiPanjang}</b></p>
+            <p><strong>Bujur Sangkar:</strong> Sisi ${sisiBS} = <b>${luasBujurSangkar}</b></p>
+            <p><strong>Segitiga:</strong> Alas ${alasSgt}, Tinggi ${tinggiSgt} = <b>${luasSegitiga}</b></p>
+        `;
+
+        console.log("Luas Persegi Panjang:", luasPersegiPanjang);
+        console.log("Luas Bujur Sangkar:", luasBujurSangkar);
+        console.log("Luas Segitiga:", luasSegitiga);
+    </script>
+</body>
+</html>
